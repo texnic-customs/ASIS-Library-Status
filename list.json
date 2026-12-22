@@ -1,5 +1,193 @@
 [
   {
+    "artist": "163ONMYNECK, Polyana",
+    "title": "Баллы"
+  },
+  {
+    "artist": "163ONMYNECK, Polyana",
+    "title": "Разделились"
+  },
+  {
+    "artist": "163ONMYNECK, Polyana",
+    "title": "Салат"
+  },
+  {
+    "artist": "163ONMYNECK, Polyana, Молодой калуга",
+    "title": "Пасут"
+  },
+  {
+    "artist": "163ONMYNECK, Polyana, НЕДРЫ",
+    "title": "Грязно"
+  },
+  {
+    "artist": "163ONMYNECK, Polyana, Слава КПСС",
+    "title": "Кино"
+  },
+  {
+    "artist": "163ONMYNECK, Polyana, OG Buda",
+    "title": "50К Котлы"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Айван"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "АК"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Ангел Утешения"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Берег"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Все мои Ш"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "ГДР Music"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Гравити Фолз"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Дао"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Двуглавый орёл"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Деньги"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Дети"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Детка"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Дрифт"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Классик"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Клюв"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Лоботомия"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Лорд П"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Мальчик в Balenciaga"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Мегаломаны"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Мы работаем на Кремль"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "На свидании с другой"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Нарцисс"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Окно Овертона"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Пати"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Победоносцев"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Поминальный свинг"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Сделай мне Grime"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Сель"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Сквош"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Старые поэты"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Стрип"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Убили гендер"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Улица слёз"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Antihypeoutro"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Grime Vietnam"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Hype Boyz"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Legends of Cringe"
+  },
+  {
+    "artist": "ЗАМАЙ, Слава КПСС",
+    "title": "Sex"
+  },
+  {
+    "artist": "Кишлак",
+    "title": "Робот"
+  },
+  {
+    "artist": "Кишлак",
+    "title": "Романтика"
+  },
+  {
     "artist": "лил кидд",
     "title": "КРАСИВА"
   },
@@ -8,16 +196,168 @@
     "title": "10 негритят"
   },
   {
+    "artist": "ЛСП",
+    "title": "Пусть говорят"
+  },
+  {
+    "artist": "Максим Плакин, Воскресная школа, Слава КПСС",
+    "title": "Это электробус"
+  },
+  {
     "artist": "ПАНЦУШОТ",
     "title": "Зайка Джуди Хопс"
+  },
+  {
+    "artist": "СД, ЗАМАЙ, Слава КПСС, Тот Самый Коля",
+    "title": "Компромисс"
+  },
+  {
+    "artist": "СД, BOOKER, Слава КПСС",
+    "title": "Суперприз"
+  },
+  {
+    "artist": "семьсот семь, Кишлак",
+    "title": "каково это"
+  },
+  {
+    "artist": "Слава КПСС",
+    "title": "Вечное возвращение"
+  },
+  {
+    "artist": "Слава КПСС",
+    "title": "Диско-кактус"
+  },
+  {
+    "artist": "Слава КПСС",
+    "title": "Комната"
+  },
+  {
+    "artist": "Слава КПСС",
+    "title": "Лёд выдержит"
+  },
+  {
+    "artist": "Слава КПСС",
+    "title": "Остров"
+  },
+  {
+    "artist": "Слава КПСС, Джигли",
+    "title": "ATLANTIDA 2"
+  },
+  {
+    "artist": "Слава КПСС, тёмный принц",
+    "title": "Пески времени"
+  },
+  {
+    "artist": "Aarne, ALBLAK 52, Баста",
+    "title": "Там, где я"
+  },
+  {
+    "artist": "Aarne, Big Baby Tape, Toxi$, Chief Keef",
+    "title": "4 ur girl"
+  },
+  {
+    "artist": "ALBLAK 52",
+    "title": "Hail"
+  },
+  {
+    "artist": "ALBLAK 52, FRIENDLY THUG 52 NGG",
+    "title": "Газ в пол"
   },
   {
     "artist": "ALBLAK 52, kizaru",
     "title": "То ли еще будет"
   },
   {
+    "artist": "Basic Boy, ЛСП",
+    "title": "Стакан"
+  },
+  {
+    "artist": "BATO, Boulevard Depo",
+    "title": "УЛИЦЫ"
+  },
+  {
+    "artist": "Boulevard Depo",
+    "title": "Ох, уж эти детки"
+  },
+  {
+    "artist": "Boulevard Depo",
+    "title": "Low Battery"
+  },
+  {
+    "artist": "Boulevard Depo",
+    "title": "Lucky Bastard"
+  },
+  {
+    "artist": "Boulevard Depo",
+    "title": "PaperJet"
+  },
+  {
+    "artist": "Boulevard Depo, Big Baby Tape",
+    "title": "Люди дрессируют людей"
+  },
+  {
+    "artist": "Boulevard Depo, JEEMBO",
+    "title": "В.О.Л.К."
+  },
+  {
+    "artist": "Boulevard Depo, JEEMBO",
+    "title": "Ритуал"
+  },
+  {
+    "artist": "Boulevard Depo, JEEMBO",
+    "title": "Трасса 60"
+  },
+  {
+    "artist": "Boulevard Depo, OFFMi",
+    "title": "Antianti"
+  },
+  {
+    "artist": "Boulevard Depo, SAPA13",
+    "title": "Snake in the Snacks"
+  },
+  {
+    "artist": "Dima Roux, PHARAOH",
+    "title": "Холодно"
+  },
+  {
+    "artist": "FRIENDLY THUG 52 NGG",
+    "title": "Corner Close Day"
+  },
+  {
+    "artist": "FRIENDLY THUG 52 NGG",
+    "title": "Sorry Mama Ama Still Sniper"
+  },
+  {
     "artist": "FRIENDLY THUG 52 NGG, Скриптонит",
     "title": "na Circus"
+  },
+  {
+    "artist": "FRIENDLY THUG 52 NGG, Hugo Loud",
+    "title": "Back To Back"
+  },
+  {
+    "artist": "GODDEEM, Boulevard Depo",
+    "title": "Dolls"
+  },
+  {
+    "artist": "GODDEEM, Boulevard Depo, i61, Wefyr, PKHAT",
+    "title": "2007"
+  },
+  {
+    "artist": "i61, OG Buda",
+    "title": "STORYTELL INTRO"
+  },
+  {
+    "artist": "JEEMBO, Boulevard Depo",
+    "title": "Ghost On Stage"
+  },
+  {
+    "artist": "JEEMBO, OBLADAET",
+    "title": "ADRENALINE"
+  },
+  {
+    "artist": "kizaru",
+    "title": "300"
   },
   {
     "artist": "kizaru",
@@ -45,7 +385,27 @@
   },
   {
     "artist": "kizaru",
+    "title": "AFK"
+  },
+  {
+    "artist": "kizaru",
+    "title": "ASSORTI"
+  },
+  {
+    "artist": "kizaru",
+    "title": "BUKVA U"
+  },
+  {
+    "artist": "kizaru",
     "title": "DEFILE"
+  },
+  {
+    "artist": "kizaru",
+    "title": "DON'T ASK"
+  },
+  {
+    "artist": "kizaru",
+    "title": "EU FLEX"
   },
   {
     "artist": "kizaru",
@@ -53,7 +413,27 @@
   },
   {
     "artist": "kizaru",
+    "title": "FLIPPIN N FINESSIN"
+  },
+  {
+    "artist": "kizaru",
+    "title": "Hella Faded"
+  },
+  {
+    "artist": "kizaru",
+    "title": "HOLY GRAIL"
+  },
+  {
+    "artist": "kizaru",
     "title": "I’M HIM"
+  },
+  {
+    "artist": "kizaru",
+    "title": "LOADED"
+  },
+  {
+    "artist": "kizaru",
+    "title": "Lu4she"
   },
   {
     "artist": "kizaru",
@@ -61,7 +441,35 @@
   },
   {
     "artist": "kizaru",
+    "title": "MENACE"
+  },
+  {
+    "artist": "kizaru",
+    "title": "PRESIDENTIAL (MAJESTIC)"
+  },
+  {
+    "artist": "kizaru",
+    "title": "PURPLE DREAMS"
+  },
+  {
+    "artist": "kizaru",
+    "title": "PUS SY GOVORYAT"
+  },
+  {
+    "artist": "kizaru",
     "title": "QUAZIMODO"
+  },
+  {
+    "artist": "kizaru",
+    "title": "RIVIERA"
+  },
+  {
+    "artist": "kizaru",
+    "title": "SECRETS"
+  },
+  {
+    "artist": "kizaru",
+    "title": "SHIESTY SUMMER"
   },
   {
     "artist": "kizaru",
@@ -70,6 +478,10 @@
   {
     "artist": "kizaru",
     "title": "Speedy Gonzales"
+  },
+  {
+    "artist": "kizaru",
+    "title": "SQUADROBBER"
   },
   {
     "artist": "kizaru",
@@ -96,12 +508,372 @@
     "title": "Жизнь летит"
   },
   {
+    "artist": "kizaru, Duke Deuce",
+    "title": "Playa"
+  },
+  {
+    "artist": "KURT92, Boulevard Depo",
+    "title": "В потолок"
+  },
+  {
+    "artist": "Lida, Слава КПСС",
+    "title": "Панки Хой, Горшок Живой"
+  },
+  {
+    "artist": "Lida, Слава КПСС",
+    "title": "Панки Хой, Горшок Живой"
+  },
+  {
+    "artist": "Lida, Слава КПСС, DK, ЗАМАЙ",
+    "title": "Шерстяное худи"
+  },
+  {
+    "artist": "LOBODA, PHARAOH",
+    "title": "Boom Boom"
+  },
+  {
+    "artist": "Loc-Dog, PHARAOH",
+    "title": "Лекарство"
+  },
+  {
+    "artist": "Loc-Dog, PHARAOH",
+    "title": "Топь"
+  },
+  {
     "artist": "NEWLIGHTCHILD",
     "title": "СЕЙЧАС"
   },
   {
+    "artist": "OG Buda",
+    "title": "Беги"
+  },
+  {
+    "artist": "OG Buda",
+    "title": "Не Адекват"
+  },
+  {
+    "artist": "OG Buda, Слава КПСС",
+    "title": "Эстетика Плага"
+  },
+  {
+    "artist": "OG Prince, Big Baby Tape",
+    "title": "Outro"
+  },
+  {
+    "artist": "OG Prince, Big Baby Tape, TVETH",
+    "title": "Twist It"
+  },
+  {
+    "artist": "OG Prince, Boulevard Depo",
+    "title": "Soundtrack 2 Low Life"
+  },
+  {
+    "artist": "OG Prince, ROCKET",
+    "title": "Loco Smoco"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Баллада"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Голое дерево"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "За решёткой"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Идол"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Клуб 18. До тла"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Кто-Нибудь Знает, О Чем Эта Песня?"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Лоулайф"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Много дел"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Может Расскажешь, Что Ты Чувствуешь (Главные Ворота)"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Морион"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "На дно"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "На твоём теле"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Ничего не изменилось"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Новая эра"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Омертвение"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Передай привет"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Пломбир"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Пожар"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Пост Фактум"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Призрак"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Родная Душа"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Соната Ей"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Уаджет"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Фак ми айм дэд"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Факты"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Фул Клип"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Я Смотрел Как Ты Танцуешь"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Cadillac"
+  },
+  {
+    "artist": "PHARAOH",
+    "title": "Silence !"
+  },
+  {
+    "artist": "PHARAOH, 39",
+    "title": "Рискк"
+  },
+  {
+    "artist": "PHARAOH, 39",
+    "title": "Судный День"
+  },
+  {
+    "artist": "PHARAOH, ЛСП",
+    "title": "Золотые рыбки"
+  },
+  {
+    "artist": "PHARAOH, ЛСП",
+    "title": "Кекс"
+  },
+  {
+    "artist": "PHARAOH, Сергей Шнуров",
+    "title": "Солярис"
+  },
+  {
+    "artist": "PHARAOH, Acid Drop King",
+    "title": "Твоё место"
+  },
+  {
+    "artist": "PHARAOH, Acid Drop King",
+    "title": "RUSTRELL"
+  },
+  {
+    "artist": "PHARAOH, Destroy Lonely",
+    "title": "OMEGA"
+  },
+  {
+    "artist": "PHARAOH, Loc-Dog",
+    "title": "Время Вспять"
+  },
+  {
+    "artist": "PHARAOH, Mnogoznaal",
+    "title": "Без меня"
+  },
+  {
+    "artist": "PHARAOH, Mnogoznaal",
+    "title": "Пекло"
+  },
+  {
+    "artist": "PHARAOH, Superior.Cat.Proteus",
+    "title": "Невыносимая боль"
+  },
+  {
+    "artist": "PHARAOH, The Chemodan",
+    "title": "Проблемы"
+  },
+  {
+    "artist": "SALUKI",
+    "title": "Дамбо"
+  },
+  {
+    "artist": "SALUKI",
+    "title": "Дорогая грусть"
+  },
+  {
+    "artist": "SALUKI",
+    "title": "ЗВУЧИТ КАК ПЛАН (KREEM’S INTRO)"
+  },
+  {
+    "artist": "SALUKI",
+    "title": "Не спят"
+  },
+  {
+    "artist": "SALUKI",
+    "title": "Пекло"
+  },
+  {
+    "artist": "SALUKI",
+    "title": "ТАК ЛЕГКО ЗАМЁРЗНУТЬ"
+  },
+  {
+    "artist": "SALUKI",
+    "title": "HAHAHA"
+  },
+  {
+    "artist": "SALUKI",
+    "title": "LUNI ANA’S SONG"
+  },
+  {
+    "artist": "SALUKI",
+    "title": "WILD EA$T 2"
+  },
+  {
+    "artist": "SALUKI, Boulevard Depo",
+    "title": "Реприза"
+  },
+  {
+    "artist": "SALUKI, OG Buda, SABU",
+    "title": "MAGDALENE"
+  },
+  {
+    "artist": "SALUKI, TVETH",
+    "title": "Улицы, дома"
+  },
+  {
+    "artist": "Skurt, Слава КПСС",
+    "title": "Гёрловый период"
+  },
+  {
+    "artist": "SP4K, OBLADAET",
+    "title": "666 PRADA"
+  },
+  {
+    "artist": "SP4K, SALUKI, ROCKET",
+    "title": "Тупик"
+  },
+  {
     "artist": "T-Fest",
     "title": "4 am in London"
+  },
+  {
+    "artist": "T-Fest",
+    "title": "Бурьян"
+  },
+  {
+    "artist": "T-Fest",
+    "title": "Всё в моём доме есть"
+  },
+  {
+    "artist": "T-Fest",
+    "title": "Домосед"
+  },
+  {
+    "artist": "T-Fest",
+    "title": "Злой Мишка"
+  },
+  {
+    "artist": "T-Fest",
+    "title": "Рисуй реальность"
+  },
+  {
+    "artist": "T-Fest",
+    "title": "Снял тебя"
+  },
+  {
+    "artist": "T-Fest",
+    "title": "Соник"
+  },
+  {
+    "artist": "T-Fest",
+    "title": "Хайп"
+  },
+  {
+    "artist": "T-Fest",
+    "title": "Цвети"
+  },
+  {
+    "artist": "T-Fest",
+    "title": "Цвети либо погибни"
+  },
+  {
+    "artist": "T-Fest, Скриптонит",
+    "title": "Ага, ну"
+  },
+  {
+    "artist": "T-Fest, Barz, Makrae",
+    "title": "Щёлк-щёлк"
+  },
+  {
+    "artist": "T-Fest, Barz, Makrae",
+    "title": "Manager"
+  },
+  {
+    "artist": "T-Fest, FEDUK",
+    "title": "Изменчивый мир"
+  },
+  {
+    "artist": "T-Fest, Makrae, амд",
+    "title": "Прайс"
+  },
+  {
+    "artist": "TVETH, Boulevard Depo",
+    "title": "Metro"
+  },
+  {
+    "artist": "VELIAL SQUAD, Boulevard Depo",
+    "title": "Market Place"
+  },
+  {
+    "artist": "Whywe",
+    "title": "Чувствую cебя лучше (Им)"
   },
   {
     "artist": "YASMI",
